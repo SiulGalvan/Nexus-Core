@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "nexuscore": "0.2.0",
+  "api": 1,
+  "descripcion": "Base de compatibilidad: HeadRush Flex Prime 5.2.0 (HG12) arrancando en la MX5 (HG04). Sin firmware ni binarios.",
+  "entradas": {
+    "flex_prime_5_2_0": {
+      "descripcion": "Actualizador oficial 'HeadRush Flex Prime 5.2.0 Firmware Updater - Win.exe' (HG12); se usa la parte rootfs del Update.img (contenedor AZ0x)",
+      "update_img_sha1_observado": "05605d1325af84d6f6c75af0339eb493102e23d4",
+      "rootfs_parte_sha256": "59b382ef71f96d064d1019837a82ee8292ccd0b8219076dbe066eee1b843af49"
+    },
+    "mx5_2_7": {
+      "descripcion": "Actualizador oficial 'HeadRush MX5 2.7 Firmware Updater - Win.exe' (HG04); aporta el contenedor FIT, boot.scr y el dtbo",
+      "update_img_sha1": "82b5639ceaba94d3c07b8880694d5de2e21b9f43"
+    }
+  },
+  "salida_esperada": {
+    "dtb_hg04_contenido_sha1": "17cad683d01f6f6a9be543da11bc144885869a50",
+    "nota": "El dtb se compara por contenido (rutas, propiedades y valores); el relleno entre propiedades no cuenta."
+  },
+  "modulos_del_nucleo": ["core-hg04"]
+}
