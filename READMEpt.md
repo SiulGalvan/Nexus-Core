@@ -1,8 +1,8 @@
-# NexusCore v1.0 — Camada de compatibilidade para HeadRush MX5
+# NexusCore v1.0 — Camada de compatibilidade para HeadRush Legacy
 
 [English](README.md) | **Português** | [Español](README.es.md)
 
-**NexusCore v1.0** é um projeto de código aberto para gerar localmente uma imagem de compatibilidade destinada a executar o firmware **HeadRush Flex Prime 5.2.0 (HG12)** no hardware **HeadRush MX5 (HG04)**.
+**NexusCore v1.0** é um projeto de código aberto para gerar localmente uma imagem de compatibilidade destinada a executar o firmware **HeadRush Flex Prime 5.2.0 (HG12)** no hardware **HeadRush legacy**.
 
 > **Aviso.** Não é firmware oficial nem uma distribuição independente da HeadRush. O repositório não redistribui firmware proprietário nem binários do fabricante. Uma imagem gerada com sucesso não garante o funcionamento de todos os subsistemas.
 
@@ -12,9 +12,6 @@
 |---|---|
 | **Project** | NexusCore |
 | **Version** | 1.0 |
-| **Target hardware** | HeadRush MX5 (HG04) |
-| **Source firmware** | HeadRush Flex Prime 5.2.0 (HG12) |
-| **MX5 updater** | Official 2.7 |
 | **License** | GNU GPL v3.0 |
 
 ## Objetivos do projeto
